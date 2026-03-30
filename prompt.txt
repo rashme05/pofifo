@@ -1,0 +1,16 @@
+Fix the parameterized synchronous FIFO in sources/pofifo.sv.
+
+The FIFO uses pointer-based addressing with an extra-bit scheme to distinguish between full and empty conditions.
+
+wr_en writes din into the FIFO when space is available.
+rd_en reads the oldest value from the FIFO and drives it on dout.
+
+The FIFO must correctly generate full and empty signals and handle pointer wrap-around.
+
+The design must support simultaneous read and write operations.
+If wr_en and rd_en are asserted in the same cycle, both operations should occur whenever possible, and the FIFO occupancy should remain consistent.
+
+The implementation should behave correctly under randomized traffic, including burst accesses and boundary conditions such as transitions between full and empty states.
+
+The current design violates the expected behavior in some corner cases.
+Identify and fix the issue while preserving the existing structure and interface. 

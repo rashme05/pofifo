@@ -1,0 +1,6 @@
+<testsuites name="results">
+  <testsuite name="all" package="all">
+    <property name="random_seed" value="1774859831" />
+    <testcase name="fifo_random_test" classname="test_pofifo_hidden" file="/home/rashmi/pofifo/tests/test_pofifo_hidden.py" lineno="13" time="0.023864030838012695" sim_time_ns="2035.0" ratio_time="85274.78085380596" />
+  </testsuite>
+</testsuites>
